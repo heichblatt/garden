@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 [Mental Nodes Processing versus creating](https://www.mentalnodes.com/processing-versus-creating)

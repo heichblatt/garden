@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 A common dichotomy when talking about content structure.

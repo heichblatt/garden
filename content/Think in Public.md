@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 - To think in public, one must [[Writing is Thinking|write in public]].

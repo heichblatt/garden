@@ -1,7 +1,6 @@
 ---
 title: Welcome
-tags:
-  - epistemic-status:evergreen
+epistemic-status: evergreen
 ---
 
 This is a [[Digital Garden]].

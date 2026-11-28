@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:evergreen
+epistemic-status: evergreen
 ---
 
 There are at least four fundamental engagement patterns when working with AI.

@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 [Wiktionary](https://en.wiktionary.org/wiki/nest_egg):

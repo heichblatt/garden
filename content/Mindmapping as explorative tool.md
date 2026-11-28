@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 Because [[Writing is Thinking]], mindmapping is an excellent tool for initial exploration of subjects.

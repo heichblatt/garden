@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 Use [[AI|it]] to think and write but never let it think or write for you.
 

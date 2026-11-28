@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 As [Daniel Miesler said](https://danielmiessler.com/blog/inference-costs-are-not-sustainable):

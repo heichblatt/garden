@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:budding
+epistemic-status: budding
 ---
 
 To [[AI-Human Collaboration|onboard agentic colleagues into existing teams]] we need them to continually improve themselves, by learning from the real world, reflecting on those memories and adapting its behaviour according to insights from reflecting.

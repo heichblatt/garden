@@ -1,6 +1,5 @@
 ---
-tags:
-  - epistemic-status:seedling
+epistemic-status: seedling
 ---
 
 To properly understand how to integrate with [[AI|agentic tools]], we need to rethink collaboration models between humans and machines and continually validate via experiments. 
