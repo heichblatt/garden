@@ -62,4 +62,4 @@ tags:
 	- [An air "battle" between a Ukrainian FPV and an enemy reconnaissance drone equipped with a rear camera with an AI module for evasion](https://x.com/wartranslated/status/1851248229100183713)
 - If [the weapons available to a society strongly influence the structure of that society](https://www.reddit.com/r/dune/comments/1scfc14/comment/oeb8m1m/), how will AI-powered networked autonomous warfare change societies?
   - [China unveils Atlas drone swarm system – each one controls 96 precision drones](https://nypost.com/video/china-unveils-atlas-drone-swarm-system-each-one-controls-96-precision-drones/)
-  - [China just released footage of their robot wolves running simulated street battles with micro-missiles and grenade launchers.](https://nitter.in/MarioNawfal/status/2037801866621571562)
+  - [China just released footage of their robot wolves running simulated street battles with micro-missiles and grenade launchers.](https://x.com/MarioNawfal/status/2037801866621571562)
