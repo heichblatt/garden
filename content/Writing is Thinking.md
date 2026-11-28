@@ -19,3 +19,5 @@ Just copying stuff down is not thinking. [Taking raw notes is useless.](https://
 [Austin Kleon: Thinking on the page](https://austinkleon.substack.com/p/thinking-on-the-page)
 
 - [Venkatesh Rao: A Text Renaissance](https://www.ribbonfarm.com/2020/02/24/a-text-renaissance/)
+
+See also: [[Journaling]], [[Mindmapping as explorative tool]], [[Nest Eggs]]

@@ -41,6 +41,8 @@ See my [[Garden Rules]]
 - Similar but different:
 	- [[Second Brain]]
 	- [[Cozyweb]]
+	- [[Zettelkasten]]
+	- [[Architect, Gardener and Librarian]]
 
 ## Links
 
