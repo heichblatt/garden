@@ -3,7 +3,7 @@ tags:
   - epistemic-status:budding
 ---
 
-Journaling, in whatever form, is [[communication with yourself|Writing is Communication]], which is necessary to grow. It is a fundamental form of [[Writing is Thinking]], a prerequisite for all others.
+Journaling, in whatever form, is [[Writing is Communication|communication with yourself]], which is necessary to grow. It is a fundamental form of [[Writing is Thinking]], a prerequisite for all others.
 
 ## Others
 
