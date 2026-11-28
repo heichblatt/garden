@@ -1,5 +1,6 @@
 ---
-epistemic-status: seedling
+tags:
+  - epistemic-status:seedling
 ---
 When [[AI-Human Collaboration|humans and AI collaborate]], the level of abstraction used corresponds and defines the level of autonomy for the agent. The human can give specific step-by-step instructions or describe an idea very vaguely, the agent will adapt and either follow steps closely or get creative.
 

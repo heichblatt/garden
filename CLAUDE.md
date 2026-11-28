@@ -57,7 +57,7 @@ This means:
 
 Notes follow a loose convention:
 
-- **Frontmatter**: At minimum, include `epistemic-status: seedling|budding|evergreen`
+- **Frontmatter**: At minimum, include the status as a tag: `tags:` list with `epistemic-status:seedling|budding|evergreen` (see "Frontmatter decision" below)
 - **Content**: Sparse, dense prose. Start with a clear statement of the thought. Use blockquotes for external attributions.
 - **Links**: Use `[[wikilink]]` syntax to link to other notes. Backlinks are automatically generated.
 - **External references**: Link out to sources rather than explaining them
@@ -66,7 +66,8 @@ Example opening:
 
 ```
 ---
-epistemic-status: budding
+tags:
+  - epistemic-status:budding
 ---
 
 The core assertion: [your thought in one sentence].
@@ -75,6 +76,14 @@ The core assertion: [your thought in one sentence].
 
 [Links to related notes and external sources]
 ```
+
+### Frontmatter decision
+
+Decided: the epistemic status is written as a tag inside `tags:`, not as a custom property (`epistemic-status: budding`). Do not change this without a new decision by the author.
+
+Reason: Quartz renders only `tags` as chips and tag pages (`quartz.layout.ts`: `Component.TagList()`). Custom frontmatter keys are ignored by the web version. Verified by building the site before and after switching: with a custom property, no chip and no `tags/epistemic-status:*` pages were emitted.
+
+Known caveat: Obsidian's documented tag characters are letters, numbers, `_`, `-` and `/`. The colon in `epistemic-status:budding` is not listed, and it has not been tested in Obsidian. The nested form `epistemic-status/budding` would be valid in both tools, but the garden keeps the colon form.
 
 ---
 
