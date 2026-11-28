@@ -23,11 +23,6 @@ tags:
 - Is [[Idleness]] a necessary prerequisite for [[Creativity]]?
 	- https://austinkleon.substack.com/p/inside-my-commonplace-diary I don’t think we talk enough about amusement as a worthy enough reason to do things. I am struck over and over by how many of my favorite artists started their signature work just because they were trying to pass time in an amusing way
 - Define [[Cozyweb]]
-- Things that have been massively changed by drones
-	- concert footage
-		- [Spiritbox "Soft Spine" ft. Poppy - Live from Louder Than Life](https://www.youtube.com/watch?v=mMpEN2Jv7xM)
-	- Warfare
-	- [An air "battle" between a Ukrainian FPV and an enemy reconnaissance drone equipped with a rear camera with an AI module for evasion](https://x.com/wartranslated/status/1851248229100183713)
 - The age of networks
 	- Is the network the defining structure of our current age?
 	- What about the stream?
@@ -57,6 +52,14 @@ tags:
 		- master-apprentice relationship
     - implications for [[AI-Human Collaboration]]?
 - [Newport: Productivity Raindances](https://podcasts.apple.com/de/podcast/deep-questions-with-cal-newport/id1515786216?i=1000693020606) als Symptom, seine eigentlichen Outputs aus dem Auge verloren zu haben
+
+## Drones and warfare
+
+- Things that have been massively changed by drones
+	- concert footage
+		- [Spiritbox "Soft Spine" ft. Poppy - Live from Louder Than Life](https://www.youtube.com/watch?v=mMpEN2Jv7xM)
+	- Warfare
+	- [An air "battle" between a Ukrainian FPV and an enemy reconnaissance drone equipped with a rear camera with an AI module for evasion](https://x.com/wartranslated/status/1851248229100183713)
 - If [the weapons available to a society strongly influence the structure of that society](https://www.reddit.com/r/dune/comments/1scfc14/comment/oeb8m1m/), how will AI-powered networked autonomous warfare change societies?
   - [China unveils Atlas drone swarm system – each one controls 96 precision drones](https://nypost.com/video/china-unveils-atlas-drone-swarm-system-each-one-controls-96-precision-drones/)
   - [China just released footage of their robot wolves running simulated street battles with micro-missiles and grenade launchers.](https://nitter.in/MarioNawfal/status/2037801866621571562)
