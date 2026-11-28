@@ -1,6 +1,6 @@
 ---
 tags:
-  - epistemic-status:budding
+  - epistemic-status:seedling
 ---
 
 - Similar but different: [[Digital Garden]]
