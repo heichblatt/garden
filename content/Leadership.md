@@ -3,7 +3,7 @@ tags:
   - epistemic-status:seedling
 ---
 
-According to Markus Uhde, leadership is purposeful influence of others, mostly to improve [[Productivity]].
+According to [Markus Drude](https://www.movable-gmbh.de/de/ueber_uns.php), leadership is purposeful influence of others, mostly to improve [[Productivity]].
 
 ## Links
 
