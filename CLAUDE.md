@@ -140,3 +140,7 @@ npm run check  # catches type errors and formatting issues
 ## Tools & Workflows
 
 - [[review-uncommitted]] — skill for reviewing staging area before commits
+
+### Upstream sync
+
+`.github/workflows/sync-upstream.yml` opens a weekly PR that merges `jackyzha0/quartz` `v4`. Merge these PRs only with "Create a merge commit", never squash or rebase. The workflow checks whether the upstream commit is an ancestor of `main`; a squash or rebase drops it from the history, and a new sync PR is opened every week.
