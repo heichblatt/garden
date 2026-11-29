@@ -49,7 +49,7 @@ This means:
 - Claude may help brainstorm, clarify thinking, or improve phrasing of existing thoughts
 - Claude may not generate or author content for the garden
 - The final thought, position, and authorship must be human
-- Decided: Claude may propose wording and sources; the author chooses, edits and owns every sentence, and the commit message says so
+- Claude may propose wording and sources; the author chooses, edits and owns every sentence, and the commit message says so
 - If Claude assists, this should be transparent in the process
 
 ---
