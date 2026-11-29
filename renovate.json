@@ -2,6 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "enabledManagers": ["github-actions"],
+  "ignorePaths": [
+    ".github/workflows/ci.yaml",
+    ".github/workflows/build-preview.yaml",
+    ".github/workflows/deploy-preview.yaml",
+    ".github/workflows/docker-build-push.yaml"
+  ],
   "dependencyDashboard": true,
   "schedule": ["before 6am on saturday"],
   "automerge": true,

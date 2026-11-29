@@ -144,3 +144,8 @@ npm run check  # catches type errors and formatting issues
 ### Upstream sync
 
 `.github/workflows/sync-upstream.yml` opens a weekly PR that merges `jackyzha0/quartz` `v4`. Merge these PRs only with "Create a merge commit", never squash or rebase. The workflow checks whether the upstream commit is an ancestor of `main`; a squash or rebase drops it from the history, and a new sync PR is opened every week.
+
+Ownership split between this repo and upstream (`jackyzha0/quartz`):
+
+- **Upstream owns:** `quartz/`, `package.json`, `package-lock.json`, and the workflows `ci.yaml`, `build-preview.yaml`, `deploy-preview.yaml`, `docker-build-push.yaml`. They arrive through the sync. Do not change them here; report bugs and improvements to upstream. Renovate does not manage npm and ignores these four workflows (`renovate.json`).
+- **This repo owns:** the content, `quartz.config.ts`, `quartz.layout.ts`, `CLAUDE.md`, and the workflows `sync-upstream.yml`, `check.yaml`, `deploy.yml`. Renovate keeps the GitHub Actions in these up to date.
