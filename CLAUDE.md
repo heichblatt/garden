@@ -49,6 +49,7 @@ This means:
 - Claude may help brainstorm, clarify thinking, or improve phrasing of existing thoughts
 - Claude may not generate or author content for the garden
 - The final thought, position, and authorship must be human
+- Decided: Claude may propose wording and sources; the author chooses, edits and owns every sentence, and the commit message says so
 - If Claude assists, this should be transparent in the process
 
 ---
@@ -149,3 +150,5 @@ Ownership split between this repo and upstream (`jackyzha0/quartz`):
 
 - **Upstream owns:** `quartz/`, `package.json`, `package-lock.json`, and the workflows `ci.yaml`, `build-preview.yaml`, `deploy-preview.yaml`, `docker-build-push.yaml`. They arrive through the sync. Do not change them here; report bugs and improvements to upstream. Renovate does not manage npm and ignores these four workflows (`renovate.json`).
 - **This repo owns:** the content, `quartz.config.ts`, `quartz.layout.ts`, `CLAUDE.md`, and the workflows `sync-upstream.yml`, `check.yaml`, `deploy.yml`. Renovate keeps the GitHub Actions in these up to date.
+- **Node version:** `.node-version` is owned by this repo and managed by Renovate (`nodenv`). It is the single Node source for the own workflows; major updates are merged by hand.
+- **Also this repo's, updated by hand:** `Dockerfile` (`node:26-slim`) and `.devcontainer/`.
