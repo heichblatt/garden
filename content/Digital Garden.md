@@ -20,7 +20,7 @@ See my [[Garden Rules]]
 - Precursors:
 	- ["As We May Think" (1945) by Vannevar Bush](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/): 
 	  While not explicitly about digital gardens, this essay introduced the idea of associative trails of information, which is a key concept in digital gardening.
-	- Niklas Luhmann: Zettelkasten
+	- [[Zettelkasten|Niklas Luhmann: Zettelkasten]]
 - First Mention: Mark Bernstein: [Hypertext Gardens](https://www.eastgate.com/garden/Enter.html)
 - Modern Digital Garden
 	- [Ness Labs](https://nesslabs.com/)
@@ -41,7 +41,6 @@ See my [[Garden Rules]]
 - Similar but different:
 	- [[Second Brain]]
 	- [[Cozyweb]]
-	- [[Zettelkasten]]
 	- [[Architect, Gardener and Librarian]]
 
 ## Links
