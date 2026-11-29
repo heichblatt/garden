@@ -15,6 +15,11 @@
   "platformAutomerge": true,
   "packageRules": [
     {
+      "description": "The root Dockerfile is upstream's and unused here; it follows the sync, not Renovate",
+      "matchFileNames": ["Dockerfile"],
+      "enabled": false
+    },
+    {
       "description": "Group all non-major GitHub Actions updates into one weekly PR",
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
@@ -28,7 +33,7 @@
       "automerge": true
     },
     {
-      "description": "Update .node-version and the Node.js Docker images together",
+      "description": "Update .node-version and the Node.js image of the devcontainer together",
       "matchManagers": ["nodenv", "dockerfile", "devcontainer"],
       "matchDepNames": ["node", "library/node"],
       "groupName": "Node.js"

@@ -148,7 +148,7 @@ npm run check  # catches type errors and formatting issues
 
 Ownership split between this repo and upstream (`jackyzha0/quartz`):
 
-- **Upstream owns:** `quartz/`, `package.json`, `package-lock.json`, and the workflows `ci.yaml`, `build-preview.yaml`, `deploy-preview.yaml`, `docker-build-push.yaml`. They arrive through the sync. Do not change them here; report bugs and improvements to upstream. Renovate does not manage npm and ignores these four workflows (`renovate.json`).
+- **Upstream owns:** `quartz/`, `package.json`, `package-lock.json`, the root `Dockerfile` (only used by upstream's `docker-build-push.yaml`, which never runs here), and the workflows `ci.yaml`, `build-preview.yaml`, `deploy-preview.yaml`, `docker-build-push.yaml`. They arrive through the sync. Do not change them here; report bugs and improvements to upstream. Renovate does not manage npm and ignores the `Dockerfile` and these four workflows (`renovate.json`).
 - **This repo owns:** the content, `quartz.config.ts`, `quartz.layout.ts`, `CLAUDE.md`, and the workflows `sync-upstream.yml`, `check.yaml`, `deploy.yml`. Renovate keeps the GitHub Actions in these up to date.
-- **Node version:** `.node-version` is owned by this repo and managed by Renovate (`nodenv`). It is the single Node source for the own workflows. Renovate updates it together with the Node image in the `Dockerfile` (`node:26-slim`, manager `dockerfile`) in one "Node.js" PR; major updates are merged by hand.
+- **Node version:** `.node-version` is owned by this repo and managed by Renovate (`nodenv`). It is the single Node source for the own workflows. Major updates are merged by hand.
 - **Also this repo's:** `.devcontainer/` (managers `dockerfile` and `devcontainer`). Its Dockerfile uses the floating `library/node:lts` tag and `devcontainer.json` has no image or features, so there is currently nothing for Renovate to bump.
