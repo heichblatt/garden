@@ -26,6 +26,12 @@
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["major"],
       "automerge": true
+    },
+    {
+      "description": "Merge major Node.js updates by hand; minor and patch still automerge once the Check workflow passes",
+      "matchManagers": ["nodenv"],
+      "matchUpdateTypes": ["major"],
+      "automerge": false
     }
   ]
 }
