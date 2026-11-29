@@ -2,6 +2,9 @@
 tags:
   - epistemic-status:seedling
 ---
+
+Productivity is the abstract concept of getting something produced and divides into many areas, the economic one among them. Essentialist productivity is not another area but a judgment on any of them: whether the output is the right one.
+
 ## Essentialist Productivity
 
 According to [[Essentialism|McKeown's Essentialism]]:
