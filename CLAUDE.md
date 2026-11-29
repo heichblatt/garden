@@ -49,6 +49,7 @@ This means:
 - Claude may help brainstorm, clarify thinking, or improve phrasing of existing thoughts
 - Claude may not generate or author content for the garden
 - The final thought, position, and authorship must be human
+- Claude may propose wording and sources; the author chooses, edits and owns every sentence, and the commit message says so
 - If Claude assists, this should be transparent in the process
 
 ---
@@ -57,7 +58,7 @@ This means:
 
 Notes follow a loose convention:
 
-- **Frontmatter**: At minimum, include `epistemic-status: seedling|budding|evergreen`
+- **Frontmatter**: At minimum, include the status as a tag: `tags:` list with `epistemic-status:seedling|budding|evergreen` (see "Frontmatter decision" below)
 - **Content**: Sparse, dense prose. Start with a clear statement of the thought. Use blockquotes for external attributions.
 - **Links**: Use `[[wikilink]]` syntax to link to other notes. Backlinks are automatically generated.
 - **External references**: Link out to sources rather than explaining them
@@ -66,7 +67,8 @@ Example opening:
 
 ```
 ---
-epistemic-status: budding
+tags:
+  - epistemic-status:budding
 ---
 
 The core assertion: [your thought in one sentence].
@@ -76,6 +78,14 @@ The core assertion: [your thought in one sentence].
 [Links to related notes and external sources]
 ```
 
+### Frontmatter decision
+
+Decided: the epistemic status is written as a tag inside `tags:`, not as a custom property (`epistemic-status: budding`). Do not change this without a new decision by the author.
+
+Reason: Quartz renders only `tags` as chips and tag pages (`quartz.layout.ts`: `Component.TagList()`). Custom frontmatter keys are ignored by the web version. Verified by building the site before and after switching: with a custom property, no chip and no `tags/epistemic-status:*` pages were emitted.
+
+Known caveat: Obsidian's documented tag characters are letters, numbers, `_`, `-` and `/`. The colon in `epistemic-status:budding` is not listed, and it has not been tested in Obsidian. The nested form `epistemic-status/budding` would be valid in both tools, but the garden keeps the colon form.
+
 ---
 
 ## Common Patterns in This Garden
@@ -83,7 +93,7 @@ The core assertion: [your thought in one sentence].
 - **Thinking through opposition** — many notes explore tensions (e.g., Stream vs Garden, Consumption vs Creation, Stock and Flow)
 - **Philosophical grounding** — ideas are connected to intellectual history and referenced thinkers (Vannevar Bush, Luhmann, Maggie Appleton, etc.)
 - **Multi-language thinking** — some notes appear in German; the author thinks in multiple languages
-- **Impulses as inbox** — [Impulses.md](./content/Impulses.md) is a public scratchpad for half-formed thoughts and questions
+- **Impulses as inbox** — [Impulses.md](./content/Impulses.md) is a scratchpad for half-formed thoughts and questions. Decided: it stays in the repo (public on GitHub) but is never published on the website. It is excluded via `ignorePatterns` in `quartz.config.ts`. Do not remove it from there and do not link to it with `[[Impulses]]` from published notes (the link would be dead on the web)
 
 ---
 
@@ -131,3 +141,14 @@ npm run check  # catches type errors and formatting issues
 ## Tools & Workflows
 
 - [[review-uncommitted]] — skill for reviewing staging area before commits
+
+### Upstream sync
+
+`.github/workflows/sync-upstream.yml` opens a weekly PR that merges `jackyzha0/quartz` `v4`. Merge these PRs only with "Create a merge commit", never squash or rebase. The workflow checks whether the upstream commit is an ancestor of `main`; a squash or rebase drops it from the history, and a new sync PR is opened every week.
+
+Ownership split between this repo and upstream (`jackyzha0/quartz`):
+
+- **Upstream owns:** `quartz/`, `package.json`, `package-lock.json`, the root `Dockerfile` (only used by upstream's `docker-build-push.yaml`, which never runs here), and the workflows `ci.yaml`, `build-preview.yaml`, `deploy-preview.yaml`, `docker-build-push.yaml`. They arrive through the sync. Do not change them here; report bugs and improvements to upstream. Renovate does not manage npm and ignores the `Dockerfile` and these four workflows (`renovate.json`).
+- **This repo owns:** the content, `quartz.config.ts`, `quartz.layout.ts`, `CLAUDE.md`, and the workflows `sync-upstream.yml`, `check.yaml`, `deploy.yml`. Renovate keeps the GitHub Actions in these up to date.
+- **Node version:** `.node-version` is owned by this repo and managed by Renovate (`nodenv`). It is the single Node source for the own workflows. Major updates are merged by hand.
+- **Also this repo's:** `.devcontainer/` (managers `dockerfile` and `devcontainer`). Its Dockerfile uses the floating `library/node:lts` tag and `devcontainer.json` has no image or features, so there is currently nothing for Renovate to bump.

@@ -1,13 +1,24 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "enabledManagers": ["github-actions"],
+  "enabledManagers": ["github-actions", "nodenv", "dockerfile", "devcontainer"],
+  "ignorePaths": [
+    ".github/workflows/ci.yaml",
+    ".github/workflows/build-preview.yaml",
+    ".github/workflows/deploy-preview.yaml",
+    ".github/workflows/docker-build-push.yaml"
+  ],
   "dependencyDashboard": true,
   "schedule": ["before 6am on saturday"],
   "automerge": true,
   "automergeType": "pr",
   "platformAutomerge": true,
   "packageRules": [
+    {
+      "description": "The root Dockerfile is upstream's and unused here; it follows the sync, not Renovate",
+      "matchFileNames": ["Dockerfile"],
+      "enabled": false
+    },
     {
       "description": "Group all non-major GitHub Actions updates into one weekly PR",
       "matchManagers": ["github-actions"],
@@ -20,6 +31,18 @@
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["major"],
       "automerge": true
+    },
+    {
+      "description": "Update .node-version and the Node.js image of the devcontainer together",
+      "matchManagers": ["nodenv", "dockerfile", "devcontainer"],
+      "matchDepNames": ["node", "library/node"],
+      "groupName": "Node.js"
+    },
+    {
+      "description": "Merge major Node.js updates by hand; minor and patch still automerge once the Check workflow passes",
+      "matchManagers": ["nodenv", "dockerfile", "devcontainer"],
+      "matchUpdateTypes": ["major"],
+      "automerge": false
     }
   ]
 }

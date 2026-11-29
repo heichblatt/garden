@@ -1,3 +1,4 @@
 ---
-epistemic-status: seedling
+tags:
+  - epistemic-status:seedling
 ---

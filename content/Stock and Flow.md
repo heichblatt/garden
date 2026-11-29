@@ -11,3 +11,5 @@ tags:
 > And the real magic trick is to put them both together. To keep the ball bouncing with your flow—to maintain that open channel of communication—while you work on some kick-ass stock in the background. Sacrifice neither. The hybrid strategy.
 
 > Today, whenever I put my hands on the keyboard, I’m asking myself: Is this stock? Is this flow? How’s my mix? Do I have enough of both?
+
+Related: [[Stream vs Garden]], [[Topological vs Chronological]]

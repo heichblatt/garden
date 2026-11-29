@@ -3,7 +3,6 @@ tags:
   - epistemic-status:budding
 ---
 
-
 [Mike Caulfield: The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/)
 
 - Caufield argued that the dominant mode of online interaction had become the "stream," exemplified by platforms like Twitter, Facebook, and email inboxes.

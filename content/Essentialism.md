@@ -3,7 +3,6 @@ tags:
   - epistemic-status:seedling
 ---
 
-
 Maximize impact by focussing relentlessly on highest point of contribution.
 
 > Essentialism is a disciplined, systematic approach for determining where our highest point of contribution lies, then making execution of those things almost effortless
