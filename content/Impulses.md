@@ -22,7 +22,7 @@ tags:
 - What are my [[Garden Rules]]
 - Is [[Idleness]] a necessary prerequisite for [[Creativity]]?
 	- https://austinkleon.substack.com/p/inside-my-commonplace-diary I don’t think we talk enough about amusement as a worthy enough reason to do things. I am struck over and over by how many of my favorite artists started their signature work just because they were trying to pass time in an amusing way
-- Define [[Cozyweb]]
+- [x] Define [[Cozyweb]]
 - The age of networks
 	- Is the network the defining structure of our current age?
 	- What about the stream?
