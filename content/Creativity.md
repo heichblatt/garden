@@ -6,6 +6,6 @@ tags:
 
 > **Creativity** is the ability to form novel and valuable ideas or works using your [imagination](https://en.wikipedia.org/wiki/Imagination "Imagination").
 
-Necessary for [[Productivity]] and [[Art]].
+Necessary for [[Art]] and for [[Productivity|economic productivity]].
 
 [[Idea Sex]] is a special case of creativity.
