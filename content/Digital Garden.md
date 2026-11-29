@@ -13,6 +13,7 @@ See my [[Garden Rules]]
 - [[Stream vs Garden]]
 - [[Seeds, Trees and Fruits]]
 - [[Collector vs Creator]]
+- [[Architect, Gardener and Librarian]]
 
 ## History
 
@@ -41,7 +42,6 @@ See my [[Garden Rules]]
 - Similar but different:
 	- [[Second Brain]]
 	- [[Cozyweb]]
-	- [[Architect, Gardener and Librarian]]
 
 ## Links
 
