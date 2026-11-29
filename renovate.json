@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "enabledManagers": ["github-actions", "nodenv"],
+  "enabledManagers": ["github-actions", "nodenv", "dockerfile", "devcontainer"],
   "ignorePaths": [
     ".github/workflows/ci.yaml",
     ".github/workflows/build-preview.yaml",
@@ -28,8 +28,14 @@
       "automerge": true
     },
     {
+      "description": "Update .node-version and the Node.js Docker images together",
+      "matchManagers": ["nodenv", "dockerfile", "devcontainer"],
+      "matchDepNames": ["node", "library/node"],
+      "groupName": "Node.js"
+    },
+    {
       "description": "Merge major Node.js updates by hand; minor and patch still automerge once the Check workflow passes",
-      "matchManagers": ["nodenv"],
+      "matchManagers": ["nodenv", "dockerfile", "devcontainer"],
       "matchUpdateTypes": ["major"],
       "automerge": false
     }
