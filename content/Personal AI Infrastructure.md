@@ -35,7 +35,6 @@ graph LR
     B --> F[hosted LLM]
 ```
 
-
 ## Links
 
 - My Mastodon post about Miesler and the Reddit post about Anthropic-internal incentives: https://hachyderm.io/@heichblatt/116358671645168158
