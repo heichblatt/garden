@@ -3,7 +3,7 @@ tags:
   - epistemic-status:budding
 ---
 
-Consumption is input, creation is output. Reading, watching and scrolling are consumption; writing, connecting and publishing are creation.
+Consumption is taking in information; creation is turning it into something of your own: notes in your own words, connections, published thoughts.
 
 - [[Stream vs Garden|Streams]] favor consumption. A stream is a single, time-ordered path: there is always more to read.
 - [[Stock and Flow|Flow]] favors consumption. Flow is the feed. It keeps you in contact but leaves nothing durable.
