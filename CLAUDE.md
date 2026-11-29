@@ -92,7 +92,7 @@ Known caveat: Obsidian's documented tag characters are letters, numbers, `_`, `-
 - **Thinking through opposition** — many notes explore tensions (e.g., Stream vs Garden, Consumption vs Creation, Stock and Flow)
 - **Philosophical grounding** — ideas are connected to intellectual history and referenced thinkers (Vannevar Bush, Luhmann, Maggie Appleton, etc.)
 - **Multi-language thinking** — some notes appear in German; the author thinks in multiple languages
-- **Impulses as inbox** — [Impulses.md](./content/Impulses.md) is a public scratchpad for half-formed thoughts and questions
+- **Impulses as inbox** — [Impulses.md](./content/Impulses.md) is a scratchpad for half-formed thoughts and questions. Decided: it stays in the repo (public on GitHub) but is never published on the website. It is excluded via `ignorePatterns` in `quartz.config.ts`. Do not remove it from there and do not link to it with `[[Impulses]]` from published notes (the link would be dead on the web)
 
 ---
 
