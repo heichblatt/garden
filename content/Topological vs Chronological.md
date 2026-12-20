@@ -13,3 +13,5 @@ Later on, blogging and social media led to a predominance of chronological organ
 > We have all been trained to behave like tiny, performative corporations when it comes to presenting ourselves in digital space. Blogging evolved in the Premium Mediocre culture of Millenialism as a way to Promote Your Personal Brand™ and market your SEO-optimized Content.
 
 This is very similar to [[Stream vs Garden]] and [[Stock and Flow]].
+
+See also: [[Visualising Complexity]]
