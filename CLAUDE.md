@@ -47,10 +47,10 @@ The garden has a **firm rule on AI** (see [No AI in the Garden](./content/No%20A
 This means:
 
 - Claude may help brainstorm, clarify thinking, or improve phrasing of existing thoughts
-- Claude may not generate or author content for the garden
-- The final thought, position, and authorship must be human
-- Claude may propose wording and sources; the author chooses, edits and owns every sentence, and the commit message says so
-- If Claude assists, this should be transparent in the process
+- In a joint session with the author, Claude may also propose, edit and add content. Collaboration between author and Claude is allowed and wanted
+- Claude may not produce garden text without the author in the session: no fully automatic text production, e.g. no background jobs, scheduled tasks or unattended runs that write content
+- The final thought, position, and authorship stay human: the author decides and owns every sentence
+- Collaboration is transparent: the commit message says that Claude assisted
 
 ---
 
