@@ -1,0 +1,65 @@
+# Gitea Actions workflow (runner unicomplex-4). GitHub ignores this directory; Gitea prefers it
+# over .github/workflows, so the Pages and upstream workflows there do not run on Gitea.
+# Replaces deploy.yml and check.yaml: pull requests type-check and build, main also deploys.
+name: Build and deploy garden
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+# One deploy at a time; a running deploy is never cancelled halfway.
+concurrency:
+  group: garden-site
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # Quartz reads the git history for modification dates
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Build Quartz
+        run: |
+          npx quartz build
+          test -f public/index.html
+
+      # Only the default branch deploys; pull requests stop after the build.
+      # The key of the user web-deploy on unimatrix-934 runs only deploy-site and works only from
+      # this runner's address. DEPLOY_SSH_KEY is an Actions secret of this repository. The host key is
+      # pinned below (the ed25519 host key of unimatrix-934, listed under the address the runner connects to); update it if the host is reinstalled.
+      - name: Deploy to unimatrix-934
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          umask 077
+          dir="${{ runner.temp }}/ssh"
+          mkdir -p "$dir"
+          trap 'rm -rf "$dir"' EXIT
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$dir/key"
+          printf '%s\n' '192.168.122.1 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFQon/CqxjpVgu9G11jEP7IT8TyRDgzVGQ82y4MTz1dT' > "$dir/known_hosts"
+          tar -czf - -C public . | ssh -i "$dir/key" -o IdentitiesOnly=yes \
+            -o UserKnownHostsFile="$dir/known_hosts" -o StrictHostKeyChecking=yes \
+            web-deploy@192.168.122.1 garden
